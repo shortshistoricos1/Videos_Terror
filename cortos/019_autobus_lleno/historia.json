@@ -1,0 +1,97 @@
+{
+ "formato": "vertical",
+ "titulo": "El autobús lleno",
+ "titulo_youtube": "Iba sola en el último autobús, pero mi amiga lo veía lleno de gente 😨 #shorts",
+ "descripcion": "Una chica sola en el último autobús de la noche recibe un mensaje de su amiga: desde la parada, el autobús va lleno de gente. ¿Tú habrías mirado atrás? #terror #historiasdeterror #miedo #autobus #shorts",
+ "final": ["¿Tú habrías mirado atrás?", "Sígueme para más"],
+ "comentario": "yo no vuelvo a coger el último bus 😨",
+ "voz": {"voz": "es-ES-ElviraNeural", "rate": "-3%", "pitch": "-3Hz"},
+ "reparto": {
+  "chica": "young woman around 24 years old, long dark brown hair in a low ponytail, oversized dark green parka, jeans, white sneakers, small black backpack, pale frightened face, no logos",
+  "irene": "young woman around 25 years old, short wavy auburn hair, long beige trench coat over a grey sweater, black boots, wide scared eyes, no logos",
+  "sombra": "tall faceless dark shadow figure in a long coat, head slightly tilted, thin long arms hanging down, full body, completely black silhouette"
+ },
+ "bloques": [
+  {
+   "texto": "Cogí el último autobús de la noche. Iba sola. Pero mi amiga, desde la parada, lo veía lleno.",
+   "imagen": "empty city street at night in heavy rain, a lone old city bus with every window lit warm yellow approaching a deserted bus stop shelter, wet asphalt reflecting the lights, no people",
+   "ambiente": "lluvia",
+   "impactos": [{"texto": "LLENO", "en": "lleno"}],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Me quedé de pie, al fondo. El conductor ni se movía.",
+   "imagen": "inside an empty night bus seen from the back, long aisle between rows of empty worn seats, dim flickering fluorescent lights, rain streaming on the dark windows, the high back of the driver's seat far away at the front, no people",
+   "ambiente": "lluvia",
+   "personajes": [{"quien": "chica", "anim": "respira", "x": 0.35, "y": 0.97, "alto": 0.5}],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Vibró el móvil. Irene escribió que veía gente de pie, justo detrás de mí. Le respondí que no había nadie.",
+   "imagen": "=",
+   "ambiente": "lluvia",
+   "pausa": 2.2,
+   "chat": {
+    "contacto": "Irene",
+    "avatar": "irene",
+    "hora": "03:07",
+    "mensajes": [
+     {"de": "el", "texto": "Veo gente de pie justo detrás de ti 😨", "en": "escribió"},
+     {"de": "yo", "texto": "Qué dices, no hay nadie", "en": "Le respondí"}
+    ]
+   }
+  },
+  {
+   "texto": "Entonces noté un aliento helado en la nuca.",
+   "imagen": "close view of the back rows of a night bus, foggy rear window with a faint smudged handprint on the glass, cold blue light, rain drops, dark empty aisle, no people",
+   "ambiente": "interior",
+   "sfx": [{"tipo": "respiracion"}],
+   "personajes": [
+    {"quien": "chica", "anim": "tiembla", "x": 0.35, "y": 0.97, "alto": 0.55},
+    {"quien": "sombra", "anim": "se_acerca", "x": 0.72, "y": 0.97, "alto": 0.6, "silueta": true, "en": "aliento"}
+   ],
+   "impactos": [{"texto": "HELADO", "en": "helado"}],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Las puertas se abrieron. Irene escribió que bajara ya y que no mirara atrás.",
+   "imagen": "=",
+   "ambiente": "interior",
+   "pausa": 2.4,
+   "chat": {
+    "contacto": "Irene",
+    "avatar": "irene",
+    "hora": "03:08",
+    "mensajes": [
+     {"de": "el", "texto": "¡Baja ya!", "en": "escribió"},
+     {"de": "el", "texto": "No mires atrás 😨", "en": "no mirara", "borrado": true}
+    ]
+   }
+  },
+  {
+   "texto": "Bajé de un salto. Irene me abrazó temblando, pero miraba por encima de mi hombro.",
+   "imagen": "bus stop shelter on a wet empty street at night, the open doors of an empty bus spilling yellow light onto the rainy pavement, thick fog, no people",
+   "ambiente": "lluvia",
+   "personajes": [
+    {"quien": "chica", "anim": "camina", "desde": "der", "x": 0.6, "y": 0.97, "alto": 0.5, "en": "Bajé"},
+    {"quien": "irene", "anim": "tiembla", "x": 0.3, "y": 0.97, "alto": 0.5, "en": "Irene"}
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "El autobús se alejó vacío. Porque todos habían bajado conmigo, y seguían pegados a mi espalda.",
+   "imagen": "dark empty street at night with a city bus leaving in the distance, its red taillights fading in dense fog, wet pavement and a single dim streetlight, no people",
+   "ambiente": "viento",
+   "sfx": [{"tipo": "golpe_final", "en": "pegados"}],
+   "personajes": [
+    {"quien": "irene", "anim": "tiembla", "x": 0.3, "y": 0.97, "alto": 0.45},
+    {"quien": "chica", "anim": "respira", "x": 0.62, "y": 0.97, "alto": 0.45},
+    {"quien": "sombra", "anim": "aparece", "x": 0.12, "y": 0.97, "alto": 0.5, "silueta": true, "en": "todos"},
+    {"quien": "sombra", "anim": "aparece", "x": 0.88, "y": 0.97, "alto": 0.5, "silueta": true, "espejo": true, "en": "bajado"},
+    {"quien": "sombra", "anim": "se_acerca", "x": 0.46, "y": 0.97, "alto": 0.55, "silueta": true, "en": "pegados"}
+   ],
+   "impactos": [{"texto": "TODOS", "en": "todos"}],
+   "pausa": 1.2
+  }
+ ]
+}
