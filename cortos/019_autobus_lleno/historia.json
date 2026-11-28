@@ -10,7 +10,7 @@
  "comentario": "yo no vuelvo a coger el último bus 😨",
  "voz": {
   "voz": "es-ES-ElviraNeural",
-  "rate": "-3%",
+  "rate": "+4%",
   "pitch": "-3Hz"
  },
  "reparto": {
