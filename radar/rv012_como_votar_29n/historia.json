@@ -1,0 +1,268 @@
+{
+ "formato": "radar",
+ "marca": "radar_viral",
+ "titulo": "Cómo votar hoy en las elecciones generales del 29-N",
+ "titulo_youtube": "¿Por qué todos buscan hoy cómo votar?",
+ "fuentes": [
+  "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx",
+  "https://www.infobae.com/espana/agencias/2026/11/28/hoy-sera-noticia-domingo-29-de-noviembre/",
+  "https://www.estrelladigital.es/espana/elecciones-generales-29-n-directo-ultima-hora-jornada-electoral/20261129080040454041.html",
+  "https://glyphsignal.com/fr/google-trends/es"
+ ],
+ "voz": {
+  "voz": "es-ES-ElviraNeural",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "estilo_imagen": ", bold flat vector editorial illustration, clean geometric shapes, navy blue background with cyan and pink accents, soft gradients, modern explainer style, no text, no letters, no logos, no watermark",
+ "texto": "¿Por qué todo el mundo busca hoy cómo votar? Porque hoy, domingo veintinueve de noviembre, España elige un nuevo Congreso y un nuevo Senado. Cómo votar encabeza las tendencias de Google España. Los colegios abrieron a las nueve de la mañana y cierran a las ocho de la tarde. Para identificarte vale el DNI, también el digital en la aplicación MiDNI, el pasaporte o el carné de conducir. El resguardo del DNI en trámite no sirve, porque no lleva foto. En el Congreso se vota una lista cerrada: eliges la papeleta blanca del partido y la metes en el sobre. En el Senado la papeleta es sepia y marcas candidatos, hasta tres según la provincia. Si metes en un sobre papeletas de partidos distintos, el voto es nulo. Un sobre vacío cuenta como voto en blanco. Más de un millón seiscientos mil jóvenes votan por primera vez en unas generales. Habrá dos avances de participación durante la tarde, y los resultados provisionales llegan desde las nueve de la noche. ¿Ya has votado? Si quieres saber lo más buscado de cada día, sígueme. Soy Radar Viral.",
+ "cierre_desde": "Si quieres",
+ "cierre": {
+  "lema": "Lo más buscado de cada día",
+  "comentario": "¿Ya has votado? 👇"
+ },
+ "escenas": [
+  {
+   "fondo": "dark",
+   "imagen": "a smartphone lying on a desk with a glowing blank search bar on its screen, soft navy and cyan light, no people, no text, no letters, no logos",
+   "elementos": [
+    {
+     "tipo": "tag",
+     "texto": "Radar Viral · hoy",
+     "en": "Por qué"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿Por qué todos buscan",
+     "tam": 105,
+     "en": "todo el mundo"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "cómo votar?",
+     "color": "rojo",
+     "tam": 130,
+     "en": "cómo votar"
+    },
+    {
+     "tipo": "busqueda",
+     "texto": "cómo votar",
+     "en": "busca hoy"
+    },
+    {
+     "tipo": "sello",
+     "texto": "● Tendencia hoy",
+     "en": "hoy"
+    }
+   ]
+  },
+  {
+   "desde": "Porque hoy",
+   "etiqueta": "01 · HOY SE VOTA",
+   "fondo": "dark",
+   "imagen": "a simple ballot box with a slot and a blank paper envelope beside it on a table, navy background with cyan and pink accents, no people, no text, no letters, no logos",
+   "elementos": [
+    {
+     "tipo": "fecha",
+     "dia": 29,
+     "mes": "NOVIEMBRE",
+     "etiqueta": "Elecciones generales 2026",
+     "en": "veintinueve de noviembre"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 470,
+     "pie": "España elige Congreso y Senado",
+     "en": "nuevo Congreso"
+    },
+    {
+     "tipo": "sello",
+     "texto": "Congreso y Senado",
+     "en": "nuevo Senado"
+    }
+   ]
+  },
+  {
+   "desde": "Cómo votar encabeza",
+   "etiqueta": "02 · TENDENCIA N.º 1",
+   "fondo": "red",
+   "imagen": "a large glowing magnifying glass in front of a stylized ballot box, flat navy background with cyan and pink accents, no people, no text, no letters, no logos",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Tendencia n.º 1",
+     "tam": 125,
+     "en": "tendencias"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "«Cómo votar»",
+     "texto": "N.º 1 en tendencias de Google España",
+     "en": "Google"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 450,
+     "pie": "También: «dónde votar»",
+     "en": "Google España"
+    }
+   ]
+  },
+  {
+   "desde": "Los colegios",
+   "etiqueta": "03 · HORARIO",
+   "fondo": "dark",
+   "imagen": "an open classroom door at the end of an empty bright school corridor with soft navy and cyan light, no people, no text, no numbers, no letters, no logos",
+   "elementos": [
+    {
+     "tipo": "tarjeta",
+     "titulo": "9:00 a 20:00",
+     "texto": "Horario de los colegios",
+     "en": "nueve de la mañana"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 450,
+     "pie": "Abiertos hasta las 8 de la tarde",
+     "en": "cierran"
+    },
+    {
+     "tipo": "sello",
+     "texto": "Cierran a las 20:00",
+     "en": "ocho de la tarde"
+    }
+   ]
+  },
+  {
+   "desde": "Para identificarte",
+   "etiqueta": "04 · QUÉ LLEVAR",
+   "fondo": "dark",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Qué llevar",
+     "tam": 130,
+     "en": "identificarte"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "DNI físico o digital",
+     "texto": "También con la app MiDNI",
+     "en": "MiDNI"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "Pasaporte o carné",
+     "texto": "De conducir, con foto",
+     "en": "carné de conducir"
+    },
+    {
+     "tipo": "sello",
+     "texto": "Resguardo: no vale",
+     "en": "no sirve"
+    }
+   ]
+  },
+  {
+   "desde": "En el Congreso",
+   "etiqueta": "05 · LAS PAPELETAS",
+   "fondo": "bone",
+   "imagen": "a white paper ballot and a sepia colored paper ballot lying side by side next to an envelope, blank with nothing written on them, flat navy background with cyan and pink accents, no people, no text, no letters, no logos",
+   "elementos": [
+    {
+     "tipo": "tarjeta",
+     "titulo": "Congreso: papeleta blanca",
+     "texto": "Lista cerrada, un sobre",
+     "en": "papeleta blanca"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "Senado: papeleta sepia",
+     "texto": "Hasta 3 candidatos",
+     "en": "sepia"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 440,
+     "pie": "Blanca para el Congreso, sepia para el Senado",
+     "en": "hasta tres"
+    }
+   ]
+  },
+  {
+   "desde": "Si metes",
+   "etiqueta": "06 · VOTO NULO",
+   "fondo": "dark",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Voto nulo",
+     "color": "rojo",
+     "tam": 140,
+     "en": "nulo"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "Papeletas de partidos distintos",
+     "texto": "En el mismo sobre",
+     "en": "partidos distintos"
+    },
+    {
+     "tipo": "sello",
+     "texto": "Sobre vacío = en blanco",
+     "en": "voto en blanco"
+    }
+   ]
+  },
+  {
+   "desde": "Más de un millón",
+   "etiqueta": "07 · PRIMERA VEZ",
+   "fondo": "dark",
+   "imagen": "a brand new blank envelope with a small bright star sticker resting on top of a ballot box, navy background with cyan and pink accents, no people, no text, no letters, no logos",
+   "elementos": [
+    {
+     "tipo": "dato",
+     "valor": 1.6,
+     "sufijo": "",
+     "etiqueta": "millones votan por primera vez",
+     "en": "seiscientos mil"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 450,
+     "pie": "Primera vez en unas generales",
+     "en": "jóvenes"
+    },
+    {
+     "tipo": "sello",
+     "texto": "Primer voto",
+     "en": "primera vez"
+    }
+   ]
+  },
+  {
+   "desde": "Habrá dos",
+   "etiqueta": "08 · RESULTADOS",
+   "fondo": "red",
+   "elementos": [
+    {
+     "tipo": "tarjeta",
+     "titulo": "Dos avances",
+     "texto": "De participación, por la tarde",
+     "en": "avances de participación"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "Desde las 21:00",
+     "texto": "Resultados provisionales",
+     "en": "nueve de la noche"
+    },
+    {
+     "tipo": "sello",
+     "texto": "¿Ya has votado?",
+     "en": "Ya has votado"
+    }
+   ]
+  }
+ ]
+}
