@@ -1,0 +1,176 @@
+{
+ "formato": "vertical",
+ "titulo": "La figura número trece",
+ "titulo_youtube": "Conté doce figuras de cera en el museo, pero en la cámara había trece 😨 #shorts",
+ "descripcion": "Un vigilante nocturno de un museo de cera cuenta doce figuras, pero su compañero de las cámaras ve trece... y la nueva lleva su uniforme. ¿Tú habrías seguido con la ronda? #terror #historiasdeterror #miedo #museodecera #shorts",
+ "final": [
+  "¿Tú habrías seguido la ronda?",
+  "Sígueme para más"
+ ],
+ "comentario": "yo no vuelvo a un museo de cera 😨",
+ "voz": {
+  "voz": "es-ES-AlvaroNeural",
+  "rate": "+6%",
+  "pitch": "-4Hz"
+ },
+ "reparto": {
+  "vigilante": "man around 42 years old, short dark hair, light stubble, tired eyes, navy blue security guard uniform with a dark cap, holding a flashlight, no logos, no badges with text",
+  "figura": "wax figure copy of a man around 42 years old with short dark hair and light stubble, identical navy blue security guard uniform with a dark cap, unnaturally smooth pale glossy waxy skin, glassy fixed eyes, stiff upright posture, arms at its sides, full body, no logos"
+ },
+ "bloques": [
+  {
+   "texto": "Soy vigilante nocturno en un museo de cera. Anoche sobraba una figura.",
+   "imagen": "wide shot of a dim wax museum hall at night, a row of old-fashioned period-costume wax figures standing on low pedestals behind velvet ropes, cold blue light, long shadows, glossy motionless faces, no text, no signs, no letters",
+   "ambiente": "interior",
+   "impactos": [
+    {
+     "texto": "SOBRABA",
+     "en": "sobraba"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Hice la ronda y las conté. Doce, como siempre.",
+   "imagen": "long dark museum corridor with rows of glass display cases and stone pedestals, a single hanging bulb, polished floor reflecting the light, no text, no signs, no letters, no people",
+   "ambiente": "interior",
+   "personajes": [
+    {
+     "quien": "vigilante",
+     "anim": "camina",
+     "desde": "izq",
+     "x": 0.4,
+     "y": 0.97,
+     "alto": 0.55,
+     "en": "Hice"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "DOCE",
+     "en": "Doce"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Vibró el móvil. Raúl, desde las cámaras, escribió que veía trece. Le respondí que eran doce. Leí que la nueva llevaba mi uniforme.",
+   "imagen": "=",
+   "ambiente": "interior",
+   "pausa": 2.6,
+   "chat": {
+    "contacto": "Raúl",
+    "hora": "02:47",
+    "mensajes": [
+     {
+      "de": "el",
+      "texto": "Tío, en pantalla veo trece figuras 😨",
+      "en": "escribió"
+     },
+     {
+      "de": "yo",
+      "texto": "Cuento doce, como siempre",
+      "en": "Le respondí"
+     },
+     {
+      "de": "el",
+      "texto": "La nueva lleva tu uniforme",
+      "en": "la nueva"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Alumbré el pasillo. Las doce figuras ya no miraban al frente: todas me miraban a mí.",
+   "imagen": "flashlight beam cutting through the dark in a wax museum hall, twelve period-costume wax figures on pedestals all turned with glassy faces toward the viewer, cold blue light, long shadows, no text, no signs, no letters",
+   "ambiente": "interior",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "todas"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "TODAS",
+     "en": "todas"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Y al fondo, la número trece tenía mi cara.",
+   "imagen": "end of a long dark museum corridor lit only by a faint flashlight beam, an empty stone pedestal far away in the cold blue fog, polished floor, no text, no signs, no letters, no people",
+   "ambiente": "interior",
+   "personajes": [
+    {
+     "quien": "vigilante",
+     "anim": "tiembla",
+     "x": 0.25,
+     "y": 0.97,
+     "alto": 0.55
+    },
+    {
+     "quien": "figura",
+     "anim": "aparece",
+     "x": 0.62,
+     "y": 0.82,
+     "alto": 0.38,
+     "en": "al fondo"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "TRECE",
+     "en": "trece"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Quise correr, pero no sentía los pies. Mis manos brillaban, lisas y frías como la cera.",
+   "imagen": "extreme close-up of a man's hands holding a flashlight, the skin turning pale, smooth and glossy like wax, cold blue light, dark museum background, no face, no text, no letters",
+   "ambiente": "interior",
+   "sfx": [
+    {
+     "tipo": "latido"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "CERA",
+     "en": "la cera"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Ahora soy la figura trece. Cada noche, el vigilante nuevo cuenta doce. Y yo espero a que cuente trece.",
+   "imagen": "wide shot of a dim wax museum hall at night seen from behind a pedestal, twelve period-costume wax figures on pedestals and one empty pedestal at the center, a tiny flashlight beam of someone far away, cold blue light, no text, no signs, no letters, no living people",
+   "ambiente": "interior",
+   "personajes": [
+    {
+     "quien": "figura",
+     "anim": "respira",
+     "x": 0.5,
+     "y": 0.95,
+     "alto": 0.5,
+     "en": "Ahora"
+    }
+   ],
+   "sfx": [
+    {
+     "tipo": "golpe_final",
+     "en": "a que cuente"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "TRECE",
+     "en": "cuente trece"
+    }
+   ],
+   "pausa": 1.4
+  }
+ ]
+}
