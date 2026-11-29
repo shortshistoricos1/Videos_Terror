@@ -14,8 +14,7 @@
   "pitch": "-4Hz"
  },
  "reparto": {
-  "vigilante": "man around 42 years old, short dark hair, light stubble, tired eyes, navy blue security guard uniform with a dark cap, holding a flashlight, no logos, no badges with text",
-  "figura": "wax figure copy of a man around 42 years old with short dark hair and light stubble, identical navy blue security guard uniform with a dark cap, unnaturally smooth pale glossy waxy skin, glassy fixed eyes, stiff upright posture, arms at its sides, full body, no logos"
+  "vigilante": "man around 42 years old, short dark hair, light stubble, tired eyes, navy blue security guard uniform with a dark cap, holding a flashlight, no logos, no badges with text"
  },
  "bloques": [
   {
@@ -28,7 +27,7 @@
      "en": "sobraba"
     }
    ],
-   "pausa": 0.3
+   "pausa": 0.2
   },
   {
    "texto": "Hice la ronda y las conté. Doce, como siempre.",
@@ -51,13 +50,13 @@
      "en": "Doce"
     }
    ],
-   "pausa": 0.3
+   "pausa": 0.2
   },
   {
    "texto": "Vibró el móvil. Raúl, desde las cámaras, escribió que veía trece. Le respondí que eran doce. Leí que la nueva llevaba mi uniforme.",
    "imagen": "=",
    "ambiente": "interior",
-   "pausa": 2.6,
+   "pausa": 2.2,
    "chat": {
     "contacto": "Raúl",
     "hora": "02:47",
@@ -96,7 +95,7 @@
      "en": "todas"
     }
    ],
-   "pausa": 0.3
+   "pausa": 0.2
   },
   {
    "texto": "Y al fondo, la número trece tenía mi cara.",
@@ -105,17 +104,10 @@
    "personajes": [
     {
      "quien": "vigilante",
-     "anim": "tiembla",
-     "x": 0.25,
-     "y": 0.97,
-     "alto": 0.55
-    },
-    {
-     "quien": "figura",
      "anim": "aparece",
-     "x": 0.62,
-     "y": 0.82,
-     "alto": 0.38,
+     "x": 0.55,
+     "y": 0.97,
+     "alto": 0.42,
      "en": "al fondo"
     }
    ],
@@ -125,7 +117,7 @@
      "en": "trece"
     }
    ],
-   "pausa": 0.3
+   "pausa": 0.2
   },
   {
    "texto": "Quise correr, pero no sentía los pies. Mis manos brillaban, lisas y frías como la cera.",
@@ -142,7 +134,7 @@
      "en": "la cera"
     }
    ],
-   "pausa": 0.3
+   "pausa": 0.2
   },
   {
    "texto": "Ahora soy la figura trece. Cada noche, el vigilante nuevo cuenta doce. Y yo espero a que cuente trece.",
@@ -150,11 +142,11 @@
    "ambiente": "interior",
    "personajes": [
     {
-     "quien": "figura",
+     "quien": "vigilante",
      "anim": "respira",
      "x": 0.5,
-     "y": 0.95,
-     "alto": 0.5,
+     "y": 0.66,
+     "alto": 0.4,
      "en": "Ahora"
     }
    ],
@@ -170,7 +162,7 @@
      "en": "cuente trece"
     }
    ],
-   "pausa": 1.4
+   "pausa": 1.2
   }
  ]
 }
