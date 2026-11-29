@@ -1,0 +1,230 @@
+{
+ "formato": "radar",
+ "titulo_youtube": "¿Por qué todo el mundo habla de Werwulf? 😱 #shorts",
+ "descripcion": "Werwulf, lo nuevo de Robert Eggers (el director de Nosferatu), llega a los cines el 25 de diciembre y su campaña sigue las lunas llenas. ¿La verás? 👇 #terror #werwulf #roberteggers #shorts",
+ "fuentes": [
+  "https://www.flickeringmyth.com/aaron-taylor-johnson-is-on-the-hunt-in-the-first-clip-from-robert-eggers-werwulf/",
+  "https://www.dreadcentral.com/trailer/590271/werwulf-new-trailer-teases-robert-eggers-brutal-transformation-horror/",
+  "https://hypebeast.com/2026/9/focus-features-werwulf-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe-official-trailer-release-info",
+  "https://gizmodo.com/another-full-moon-means-another-werwulf-trailer-2000817745",
+  "https://www.ecartelera.com/peliculas/werwulf/"
+ ],
+ "voz": {
+  "voz": "es-ES-AlvaroNeural",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "texto": "¿Por qué todo el mundo habla hoy de Werwulf? Porque faltan veintiséis días para que llegue a los cines, el veinticinco de diciembre, también en España. La dirige Robert Eggers, el director de Nosferatu. Aaron Taylor-Johnson es un hombre maldito, Lily-Rose Depp es su esposa y Willem Dafoe, el caballero que debe cazar a los lobos. Todo ocurre en la Inglaterra del siglo trece. La idea: devolver al hombre lobo a su folclore, sin balas de plata. Y su campaña sigue las lunas llenas: el primer clip salió el veinticuatro de noviembre. Si quieres el terror del que todo el mundo habla, sígueme. Esto es Shorts Terror España.",
+ "reparto": {
+  "maldito": "haggard medieval peasant man in a torn muddy wool tunic, long matted hair, sunken eyes, hunched posture, standing, generic fictional character"
+ },
+ "escenas": [
+  {
+   "imagen": "lonely medieval English village at night under a huge full moon, thatched huts, muddy paths, dark forest, mist, ominous, vertical, no people, no text, no lettering",
+   "ambiente": "viento",
+   "fondo": "dark",
+   "elementos": [
+    {
+     "tipo": "tag",
+     "texto": "Radar del terror · hoy",
+     "en": "Por qué"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿Por qué todos hablan de",
+     "tam": 118,
+     "en": "Por qué"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "Werwulf?",
+     "color": "rojo",
+     "tam": 150,
+     "en": "Werwulf"
+    },
+    {
+     "tipo": "busqueda",
+     "texto": "werwulf",
+     "en": "Werwulf"
+    },
+    {
+     "tipo": "sello",
+     "texto": "● Tendencia hoy",
+     "en": "Werwulf"
+    }
+   ]
+  },
+  {
+   "desde": "Porque faltan",
+   "etiqueta": "01 · EL ESTRENO",
+   "fondo": "dark",
+   "imagen": "medieval stone church at night in the snow, one candle glowing in a window, bare trees, fog, ominous Christmas eve mood, no people, no text, no lettering",
+   "ambiente": "viento",
+   "elementos": [
+    {
+     "tipo": "dato",
+     "valor": 26,
+     "etiqueta": "días para el estreno",
+     "en": "veintiséis días"
+    },
+    {
+     "tipo": "fecha",
+     "dia": 25,
+     "mes": "diciembre",
+     "etiqueta": "cines · también en España",
+     "en": "veinticinco de diciembre"
+    }
+   ]
+  },
+  {
+   "desde": "La dirige Robert Eggers",
+   "etiqueta": "02 · EL DIRECTOR",
+   "fondo": "red",
+   "imagen": "empty medieval wooden hall interior lit by a single torch, rough timber beams, earthen floor, long shadows, no people, no text, no lettering",
+   "ambiente": "interior",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Robert Eggers",
+     "tam": 130,
+     "en": "Robert Eggers"
+    },
+    {
+     "tipo": "tag",
+     "texto": "Director de «Nosferatu»",
+     "en": "Nosferatu"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 540,
+     "en": "Nosferatu"
+    }
+   ]
+  },
+  {
+   "desde": "Aaron Taylor-Johnson",
+   "etiqueta": "03 · EL REPARTO",
+   "fondo": "dark",
+   "imagen": "dark misty forest clearing at dusk with a lone medieval wooden hut, mud and fog, wolf shadow among distant trees, no speech bubbles, no text, no lettering",
+   "ambiente": "viento",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Taylor-Johnson",
+     "tam": 118,
+     "en": "Aaron Taylor-Johnson"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 560,
+     "en": "hombre maldito",
+     "personajes": [
+      {
+       "quien": "maldito",
+       "anim": "aparece",
+       "en": "hombre maldito",
+       "alto": 0.9
+      }
+     ]
+    },
+    {
+     "tipo": "sello",
+     "texto": "Lily-Rose Depp · esposa",
+     "en": "Lily-Rose Depp"
+    },
+    {
+     "tipo": "sello",
+     "texto": "Willem Dafoe · caballero",
+     "en": "Willem Dafoe"
+    }
+   ]
+  },
+  {
+   "desde": "Todo ocurre",
+   "etiqueta": "04 · LA ÉPOCA",
+   "fondo": "bone",
+   "imagen": "muddy medieval English village road in rain, plague-era cottages, crows on a wooden fence, gray sky, ominous, no people, no text, no lettering",
+   "ambiente": "lluvia",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Inglaterra",
+     "tam": 140,
+     "en": "Inglaterra"
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "siglo XIII",
+     "color": "rojo",
+     "tam": 110,
+     "en": "siglo trece"
+    },
+    {
+     "tipo": "imagen",
+     "alto": 520,
+     "en": "siglo trece"
+    }
+   ]
+  },
+  {
+   "desde": "La idea",
+   "etiqueta": "05 · EL FOLCLORE",
+   "fondo": "dark",
+   "imagen": "ancient carved wooden wolf mask and a rusty iron hunting trap on mossy stone, dark forest, candlelight, folklore mood, no people, no text, no lettering",
+   "ambiente": "interior",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Sin balas",
+     "tam": 140,
+     "en": "sin balas"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "de plata",
+     "color": "rojo",
+     "tam": 140,
+     "en": "de plata"
+    },
+    {
+     "tipo": "tarjeta",
+     "titulo": "La idea",
+     "texto": "El hombre lobo vuelve al folclore",
+     "en": "folclore"
+    }
+   ]
+  },
+  {
+   "desde": "Y su campaña",
+   "etiqueta": "06 · LUNA LLENA",
+   "fondo": "red",
+   "imagen": "huge blood-red full moon over a dark forest, lone wolf silhouette howling on a distant hill, vertical, no people, no text, no lettering",
+   "ambiente": "viento",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Luna llena",
+     "tam": 140,
+     "en": "lunas llenas"
+    },
+    {
+     "tipo": "fecha",
+     "dia": 24,
+     "mes": "noviembre",
+     "etiqueta": "primer clip",
+     "en": "veinticuatro de noviembre"
+    },
+    {
+     "tipo": "sello",
+     "texto": "● Campaña lunar",
+     "en": "primer clip"
+    }
+   ]
+  }
+ ],
+ "cierre_desde": "Si quieres",
+ "cierre": {
+  "lema": "Para el terror del día",
+  "comentario": "¿la verás? 👇"
+ }
+}
