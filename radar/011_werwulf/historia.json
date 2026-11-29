@@ -92,12 +92,12 @@
     {
      "tipo": "tag",
      "texto": "Director de «Nosferatu»",
-     "en": "Nosferatu"
+     "en": "el director de"
     },
     {
      "tipo": "imagen",
      "alto": 540,
-     "en": "Nosferatu"
+     "en": "Eggers"
     }
    ]
   },
@@ -111,7 +111,7 @@
     {
      "tipo": "titulo",
      "texto": "Taylor-Johnson",
-     "tam": 118,
+     "tam": 94,
      "en": "Aaron Taylor-Johnson"
     },
     {
