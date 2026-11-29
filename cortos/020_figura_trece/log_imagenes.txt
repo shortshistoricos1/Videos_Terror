@@ -1,0 +1,10 @@
+Motor de imágenes: cloudflare | account id: 32 caracteres | token: 53 caracteres
+cloudflare 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (a5092244-7fcb-4f32-a958-d797efd37cc4)","code":8007}],"success":false,"result":{},"messages":[]}
+personaje ok personaje_vigilante.png (774, 913)
+personaje ok personaje_figura.png (601, 974)
+profundidad ok bloque_000_depth.png
+profundidad ok bloque_001_depth.png
+profundidad ok bloque_003_depth.png
+profundidad ok bloque_004_depth.png
+profundidad ok bloque_005_depth.png
+profundidad ok bloque_006_depth.png
