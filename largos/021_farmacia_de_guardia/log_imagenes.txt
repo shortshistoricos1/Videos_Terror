@@ -1,0 +1,43 @@
+Motor de imágenes: cloudflare | account id: 32 caracteres | token: 53 caracteres
+cloudflare 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (836a6b36-9a25-420e-80c8-c436c750b4d6)","code":8007}],"success":false,"result":{},"messages":[]}
+personaje ok personaje_lucia.png (543, 976)
+personaje ok personaje_cliente.png (548, 839)
+personaje ok personaje_alberto.png (295, 755)
+profundidad ok bloque_000_depth.png
+profundidad ok bloque_001_depth.png
+profundidad ok bloque_003_depth.png
+profundidad ok bloque_004_depth.png
+profundidad ok bloque_005_depth.png
+profundidad ok bloque_008_depth.png
+profundidad ok bloque_009_depth.png
+profundidad ok bloque_010_depth.png
+profundidad ok bloque_011_depth.png
+profundidad ok bloque_012_depth.png
+profundidad ok bloque_014_depth.png
+profundidad ok bloque_015_depth.png
+profundidad ok bloque_016_depth.png
+profundidad ok bloque_017_depth.png
+profundidad ok bloque_019_depth.png
+profundidad ok bloque_020_depth.png
+profundidad ok bloque_021_depth.png
+profundidad ok bloque_023_depth.png
+profundidad ok bloque_025_depth.png
+profundidad ok bloque_026_depth.png
+profundidad ok bloque_027_depth.png
+profundidad ok bloque_029_depth.png
+profundidad ok bloque_030_depth.png
+profundidad ok bloque_031_depth.png
+profundidad ok bloque_032_depth.png
+profundidad ok bloque_033_depth.png
+profundidad ok bloque_034_depth.png
+profundidad ok bloque_036_depth.png
+profundidad ok bloque_038_depth.png
+profundidad ok bloque_041_depth.png
+profundidad ok bloque_042_depth.png
+profundidad ok bloque_044_depth.png
+profundidad ok bloque_045_depth.png
+profundidad ok bloque_046_depth.png
+profundidad ok bloque_049_depth.png
+profundidad ok bloque_050_depth.png
+profundidad ok bloque_053_depth.png
+profundidad ok bloque_055_depth.png
