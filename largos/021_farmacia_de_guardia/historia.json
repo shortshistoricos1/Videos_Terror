@@ -1,0 +1,791 @@
+{
+ "titulo": "LA FARMACIA DE GUARDIA",
+ "subtitulo": "Una historia de miedo",
+ "titulo_youtube": "A las 3:00 empezaron a llegar clientes que murieron en 1976 | Historia de terror",
+ "descripcion": "Lucía acepta una semana de guardias nocturnas en la farmacia de un pueblo de montaña. A las tres suena la campanilla de la ventanilla y llega un cliente que paga con una moneda de hace cuarenta años. Al día siguiente hay una cola en la plaza, y un cuaderno azul que firmó sin leer.\n\n¿Tú habrías firmado el cuaderno azul? Te leo en comentarios.",
+ "tags": [
+  "historias de miedo",
+  "historia de terror",
+  "relatos de terror",
+  "terror español",
+  "creepypasta en español",
+  "farmacia de guardia",
+  "pueblo de noche",
+  "historias de fantasmas",
+  "terror psicológico",
+  "historias de terror narradas",
+  "chat de terror",
+  "cuaderno azul"
+ ],
+ "final": [
+  "¿Tú habrías enviado el mensaje?",
+  "Suscríbete para más historias de miedo"
+ ],
+ "miniatura": {
+  "texto1": "NO FIRMES",
+  "texto2": "FARMACIA DE GUARDIA",
+  "bloque": 21
+ },
+ "voz": {
+  "voz": "es-ES-ElviraNeural",
+  "rate": "-6%",
+  "pitch": "-3Hz"
+ },
+ "reparto": {
+  "lucia": "Spanish woman around 31 years old, shoulder-length dark brown hair tied back loosely, white pharmacist coat over a thick green knitted jumper, tired pale face with dark circles under her eyes, full body",
+  "cliente": "dead villager from the 1970s, long dark wool overcoat, wide-brim black hat, pale grey face in deep shadow, hollow eyes, standing very still, one hand held out open, full body",
+  "alberto": "Spanish man around 52 years old, short white hair, brown wool overcoat, kind tired face, very pale skin, full body"
+ },
+ "bloques": [
+  {
+   "texto": "A las tres de la madrugada sonó la campanilla de la ventanilla de guardia. Un hombre me pidió un jarabe y me pagó con una moneda de hace cuarenta años. Se llamaba Eusebio Gil. Murió en mil novecientos setenta y seis.",
+   "imagen": "close-up of a small wooden night-service hatch window in a pharmacy door seen from inside, brass bell above it, fogged glass, dark snowy village square and a single streetlamp beyond, green neon glow, no people",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "golpes",
+     "en": "sonó la campanilla"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "1976",
+     "en": "setenta y seis"
+    }
+   ],
+   "pausa": 1.8
+  },
+  {
+   "texto": "Hoy te cuento esto desde la misma farmacia. Todavía no he podido irme. Pero antes de seguir, tienes que saber cómo llegué aquí. Porque todo empezó con un mensaje muy amable de alguien en quien yo confiaba.",
+   "imagen": "small mountain village in central Spain at dusk in winter, stone houses, bare trees, thin snow on the rooftops, a single streetlamp, a green neon pharmacy cross glowing on a corner building, no people",
+   "ambiente": "viento",
+   "pausa": 1.4
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Uno. La guardia."
+  },
+  {
+   "texto": "Me llamo Lucía, tengo treinta y un años y soy farmacéutica. Llevaba medio año sin un contrato decente cuando don Ramiro Ferrándiz, viejo amigo de mi padre, me ofreció una semana de guardias en su farmacia, en Villanegra de la Sierra.",
+   "imagen": "dark mountain road in winter with thin fog and falling snow, an old green road sign at the roadside, headlights glow far ahead, no people",
+   "ambiente": "viento",
+   "personajes": [
+    {
+     "quien": "lucia",
+     "anim": "camina",
+     "x": 0.4,
+     "y": 0.97,
+     "alto": 0.72,
+     "desde": "izq",
+     "en": "Me llamo"
+    }
+   ]
+  },
+  {
+   "texto": "Acepté al instante. Siete noches, de diez a ocho, por el triple. Llegué a las nueve y media, con nieve fina. Don Ramiro me esperaba en la puerta con su bastón. Y no quiso entrar conmigo.",
+   "imagen": "exterior of a small old village pharmacy at night in thin snow, green neon cross, a wooden sliding hatch window beside the door, empty cobblestone square, one streetlamp, no people",
+   "ambiente": "nieve",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Me enseñó la botica en tres minutos. Los frascos de cristal, la caja antigua, la trastienda. Y una ventanilla de madera en la puerta, con una campanilla de latón. «Si suena, se atiende», me advirtió. «Siempre. Aunque no veas a nadie.»",
+   "imagen": "old Spanish village pharmacy interior at night, wooden shelves with glass jars and brown bottles, a marble counter, an antique brass cash register, a small hatch window in the door with a brass bell, flickering fluorescent light, no people",
+   "ambiente": "interior",
+   "impactos": [
+    {
+     "texto": "SE ATIENDE",
+     "en": "se atiende"
+    }
+   ],
+   "pausa": 1.2
+  },
+  {
+   "texto": "Antes de irse añadió una cosa: al acabar cada noche, debía firmar el recibí del turno en el cuaderno azul. Cerró con llave por fuera y se alejó con prisa.",
+   "imagen": "=",
+   "ambiente": "nieve",
+   "pausa": 1.2
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Dos. El primer cliente."
+  },
+  {
+   "texto": "A las doce todo estaba en silencio. Solo se oía el zumbido del neón y el crujir de las baldas. A las tres menos un minuto, me quedé mirando la ventanilla.",
+   "imagen": "close-up of a small wooden night-service hatch window in a pharmacy door seen from inside, brass bell above it, fogged glass, dark snowy village square and a single streetlamp beyond, green neon glow, no people",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "A las tres menos un minuto"
+    }
+   ],
+   "pausa": 0.9
+  },
+  {
+   "texto": "Entonces sonó la campanilla. Una sola vez. Abrí la ventanilla y entró un aire húmedo, con olor a tierra mojada. Fuera había un hombre mayor con sombrero negro. No conseguía verle la cara.",
+   "imagen": "fogged glass of a pharmacy night hatch seen from the outside at night, a pale smudged handprint on the glass, green neon glow, falling snow, no people",
+   "ambiente": "nieve",
+   "personajes": [
+    {
+     "quien": "cliente",
+     "anim": "aparece",
+     "x": 0.6,
+     "y": 0.97,
+     "alto": 0.62,
+     "en": "Fuera había un hombre",
+     "silueta": true
+    }
+   ],
+   "sfx": [
+    {
+     "tipo": "golpes",
+     "en": "Entonces sonó la campanilla"
+    }
+   ],
+   "pausa": 1.0
+  },
+  {
+   "texto": "Quería un jarabe para la tos de su mujer. Se lo cobré. Pagó con una moneda de un duro, gastada, de las que ya nadie usa. Estaba helada. Y cuando la dejé en la caja, se deshizo en ceniza.",
+   "imagen": "close-up of an old Spanish one-duro coin from the 1970s on a marble pharmacy counter turning into grey ash, dim green light, no people",
+   "ambiente": "interior",
+   "sfx": [
+    {
+     "tipo": "respiracion",
+     "en": "Estaba helada"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "CENIZA",
+     "en": "ceniza"
+    }
+   ],
+   "pausa": 1.4
+  },
+  {
+   "texto": "Antes de irse me preguntó si era la nueva. Le dije que sí. «Apúntemelo, señorita. Lo demás ya me lo pagará don Ramiro». Se alejó despacio hacia la plaza. Sin dejar huellas en la nieve.",
+   "imagen": "thin layer of untouched snow in a village square at night under a single streetlamp, green neon glow reflected on it, no footprints at all, no people",
+   "ambiente": "nieve",
+   "pausa": 1.6
+  },
+  {
+   "texto": "Me temblaban las manos. Le escribí a mi amiga Inés para contárselo y le mandé una foto del mostrador. Inés tardó muy poco en responder. Y lo que escribió me dejó helada.",
+   "imagen": "smartphone glowing on a marble pharmacy counter at night beside an old black ledger, dim green light, no people",
+   "ambiente": "interior",
+   "pausa": 3.4,
+   "chat": {
+    "contacto": "Inés",
+    "hora": "03:09",
+    "mensajes": [
+     {
+      "de": "yo",
+      "texto": "Tía, un señor me ha pagado con un duro",
+      "en": "Le escribí a mi amiga"
+     },
+     {
+      "de": "yo",
+      "texto": "Se ha hecho ceniza en la caja 😳",
+      "en": "le mandé una foto"
+     },
+     {
+      "de": "el",
+      "texto": "Lu, en tu foto no hay nada",
+      "en": "Inés tardó muy poco"
+     },
+     {
+      "de": "el",
+      "texto": "El mostrador está vacío. ¿Seguro que estás sola?",
+      "en": "Y lo que escribió"
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Tres. El libro de fiados."
+  },
+  {
+   "texto": "No pude dormir. A las cuatro y media, debajo de la caja registradora, encontré un libro enorme de tapas negras. En el lomo ponía: Fiados, mil novecientos setenta y uno a mil novecientos setenta y seis.",
+   "imagen": "open old black ledger on a wooden counter with handwritten columns of names and amounts in faded ink, some lines crossed out with red ink, a green banker's lamp, close-up, no people",
+   "ambiente": "interior"
+  },
+  {
+   "texto": "Antes, en los pueblos, la farmacia fiaba. Apuntaban lo que debías y lo pagabas cuando podías. En la última página había veintitrés líneas. La primera: Gil, Eusebio, jarabe, tres pesetas. Con una raya de tinta roja encima. Todavía húmeda.",
+   "imagen": "a red fountain pen resting on an open old ledger beside a fresh wet red line crossed through a name, close-up, dim lamp, no people",
+   "ambiente": "interior",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "Con una raya"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "TODAVÍA HÚMEDA",
+     "en": "Todavía húmeda"
+    }
+   ],
+   "pausa": 1.8
+  },
+  {
+   "texto": "Veintitrés nombres. Los veintidós primeros, con la misma fecha: diciembre de mil novecientos setenta y seis. Aquel invierno hubo una gripe brava y murió media calle mayor. El último tenía otra letra, y no quise mirarlo.",
+   "imagen": "old black and white photograph from the 1970s of a small village pharmacy in winter with a long queue of villagers in heavy coats standing outside, faces blurred and indistinct",
+   "ambiente": "interior",
+   "pausa": 1.4
+  },
+  {
+   "texto": "Al amanecer firmé el recibí del turno en el cuaderno azul. Una línea, mi nombre, la fecha. No leí lo que ponía arriba, en letra pequeña. Yo siempre hago lo que me piden.",
+   "imagen": "small blue cloth-covered notebook on a pharmacy counter with a ballpoint pen beside it, dim lamp, close-up, no people",
+   "ambiente": "interior",
+   "impactos": [
+    {
+     "texto": "FIRMÉ",
+     "en": "firmé"
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Cuatro. La cola."
+  },
+  {
+   "texto": "La segunda noche, la campanilla sonó dos veces. Primero, un hombre con boina que quería pastillas para el reuma. Después, una mujer con pañuelo negro que no pidió nada. Solo estiró la mano, abierta, esperando.",
+   "imagen": "fogged glass of a pharmacy night hatch seen from the outside at night, a pale smudged handprint on the glass, green neon glow, falling snow, no people",
+   "ambiente": "nieve",
+   "personajes": [
+    {
+     "quien": "cliente",
+     "anim": "asoma",
+     "x": 0.5,
+     "y": 0.97,
+     "alto": 0.62,
+     "desde": "der",
+     "en": "Después, una mujer",
+     "silueta": true
+    }
+   ]
+  },
+  {
+   "texto": "Los dos pagaron con monedas viejas que se hicieron ceniza. Y cuando cerré la ventanilla, el libro, abierto sobre la caja, tenía dos rayas rojas nuevas. Yo no había tocado ningún bolígrafo.",
+   "imagen": "a red fountain pen resting on an open old ledger beside a fresh wet red line crossed through a name, close-up, dim lamp, no people",
+   "ambiente": "interior",
+   "pausa": 1.4
+  },
+  {
+   "texto": "Entonces miré a la plaza por el cristal empañado. Y vi la cola. Una fila de sombras quietas bajo la farola, desde la puerta de la iglesia hasta mi ventanilla. Todas mirando hacia la farmacia. Con el frío que hacía, ninguna echaba vaho.",
+   "imagen": "empty village square at night with snow, a single streetlamp, a long line of motionless dark featureless silhouettes standing in a queue across the square all facing a pharmacy with a green cross, no faces, no people details",
+   "ambiente": "viento",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "Entonces miré"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "LA COLA",
+     "en": "la cola"
+    }
+   ],
+   "pausa": 2.4
+  },
+  {
+   "texto": "Conté veinte. Veintitrés menos tres. Si el libro no mentía, me quedaban cinco noches para atender a veinte muertos. Y cada vez que despachaba a uno, notaba un poco más de frío dentro de mí.",
+   "imagen": "=",
+   "ambiente": "viento",
+   "impactos": [
+    {
+     "texto": "20 MUERTOS",
+     "en": "veinte muertos"
+    }
+   ],
+   "pausa": 1.8
+  },
+  {
+   "texto": "Le escribí a don Ramiro, aunque eran las cuatro. Le pregunté por el libro y por la gente de la plaza. Tardó mucho en responder. Y no aclaró nada de lo que le pregunté.",
+   "imagen": "smartphone glowing on a marble pharmacy counter at night beside an old black ledger, dim green light, no people",
+   "ambiente": "interior",
+   "pausa": 3.6,
+   "chat": {
+    "contacto": "Don Ramiro",
+    "hora": "04:02",
+    "mensajes": [
+     {
+      "de": "yo",
+      "texto": "Don Ramiro, hay una cola en la plaza",
+      "en": "Le escribí a don Ramiro"
+     },
+     {
+      "de": "yo",
+      "texto": "¿Qué es el libro de fiados?",
+      "en": "Le pregunté por el libro"
+     },
+     {
+      "de": "el",
+      "texto": "Atiende a todos, Lucía. Como clientes.",
+      "en": "Tardó mucho"
+     },
+     {
+      "de": "el",
+      "texto": "Y no dejes de abrir. Nunca.",
+      "en": "no aclaró nada"
+     },
+     {
+      "de": "el",
+      "texto": "Tú no tienes la culpa",
+      "borrado": true
+     }
+    ]
+   }
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Cinco. Lo que escribió mi madre."
+  },
+  {
+   "texto": "A mediodía seguía helada, aunque la calefacción estaba al máximo. Me lavé la cara en la trastienda y vi un mechón blanco, justo encima de la oreja. Yo tengo treinta y un años.",
+   "imagen": "small round mirror in an old pharmacy back bathroom reflecting only cold light and the edge of a sink, a single white hair strand on the white porcelain, no people",
+   "ambiente": "interior",
+   "personajes": [
+    {
+     "quien": "lucia",
+     "anim": "tiembla",
+     "x": 0.42,
+     "y": 0.97,
+     "alto": 0.72
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "31 AÑOS",
+     "en": "treinta y un años"
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "texto": "Le escribí a mi madre, por no estar sola con aquello. Quería saber si mi padre había pisado esa farmacia. Mamá tardó en responder. Y cuando lo hizo, escribió cosas que yo nunca había sabido.",
+   "imagen": "rear workroom of an old pharmacy, old brass scale, mortar and pestle, wooden cabinets, a single hanging lamp, cold light, no people",
+   "ambiente": "interior",
+   "pausa": 3.8,
+   "chat": {
+    "contacto": "Mamá",
+    "hora": "12:41",
+    "mensajes": [
+     {
+      "de": "yo",
+      "texto": "Mamá, ¿papá hizo guardias en Villanegra?",
+      "en": "Le escribí a mi madre"
+     },
+     {
+      "de": "el",
+      "texto": "Sí, su último invierno. Para Ramiro.",
+      "en": "Mamá tardó"
+     },
+     {
+      "de": "el",
+      "texto": "Volvió con el pelo blanco, hija.",
+      "en": "cuando lo hizo"
+     },
+     {
+      "de": "el",
+      "texto": "Dejó de dormir. En marzo, el corazón.",
+      "en": "nunca había sabido"
+     },
+     {
+      "de": "el",
+      "texto": "¿Por qué lo preguntas? Vuelve ya."
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Mi padre murió cuando yo tenía diecinueve años. Un infarto, a los cincuenta y dos. Nadie me había contado que pasó su último invierno en esta botica. Me senté en el suelo de la trastienda, abrazada al móvil.",
+   "imagen": "rear workroom of an old pharmacy, old brass scale, mortar and pestle, wooden cabinets, a single hanging lamp, cold light, no people",
+   "ambiente": "interior",
+   "personajes": [
+    {
+     "quien": "lucia",
+     "anim": "tiembla",
+     "x": 0.4,
+     "y": 0.97,
+     "alto": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "Me senté"
+    }
+   ],
+   "pausa": 2.0
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Seis. Cuando no abres."
+  },
+  {
+   "texto": "La tercera noche decidí no abrir. A las tres en punto, la campanilla empezó a sonar. Una vez. Diez. Cuarenta. Cada vez más fuerte. Yo me tapé los oídos y no me moví.",
+   "imagen": "close-up of a small wooden night-service hatch window in a pharmacy door seen from inside, brass bell above it, fogged glass, dark snowy village square and a single streetlamp beyond, green neon glow, no people",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "golpes",
+     "en": "la campanilla empezó a sonar"
+    }
+   ],
+   "pausa": 1.4
+  },
+  {
+   "texto": "Luego se apagó el neón. En la oscuridad oí cómo se agrietaba el cristal de la ventanilla. Un aire helado me subió por la espalda, con olor a tierra y a jarabe rancio. Y cuando volvió la luz, ya no estaba sola.",
+   "imagen": "pharmacy shelves at night with brown glass bottles trembling and a few fallen on the floor, flickering green light, deep shadows, no people",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "respiracion",
+     "en": "Un aire helado"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "YA NO ESTABA SOLA",
+     "en": "ya no estaba sola"
+    }
+   ],
+   "pausa": 2.0
+  },
+  {
+   "texto": "Estaban entre las estanterías. Veinte siluetas quietas, de pie, sin ojos. Ninguna se movió. Ninguna habló. Solo estiraron hacia mí una mano abierta, esperando. Y yo comprendí que no venían a comprar medicina.",
+   "imagen": "interior of an old pharmacy at night filled with dark standing silhouettes among the shelves, only their shapes visible against green light, no faces, no details",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "Estaban entre las estanterías"
+    }
+   ],
+   "pausa": 2.2
+  },
+  {
+   "texto": "Levanté la ventanilla yo misma. Les pedí que pasaran de uno en uno, con una voz que no era la mía. Y todas volvieron a su cola, tranquilas, como si nada. A mí me temblaba el cuerpo entero.",
+   "imagen": "pharmacy night hatch pushed open from the inside, cold fog pouring in, dark village square beyond with a long queue of still shadows, green neon, no people",
+   "ambiente": "viento",
+   "pausa": 1.4
+  },
+  {
+   "texto": "Atendí a nueve esa noche. Nueve nombres con su raya roja. Nueve veces el frío subió un poco más: de los dedos al codo, del codo al pecho. Por la mañana, el mechón blanco era una franja que me cruzaba la cabeza.",
+   "imagen": "close-up of a hairbrush on a bathroom shelf with a long strand of white hair, cold light, no people",
+   "ambiente": "interior",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "Nueve veces"
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "texto": "La cuarta noche ya no me resistí. Atendí a ocho, con las manos muertas. Al amanecer solo quedaban tres nombres sin tachar. Todavía no sabía que lo peor estaba escrito en letra pequeña.",
+   "imagen": "old ledger page where almost every line is crossed out with red ink and only three lines remain unmarked, close-up, green banker's lamp, no people",
+   "ambiente": "interior",
+   "pausa": 1.6
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Siete. El cuaderno azul."
+  },
+  {
+   "texto": "La quinta noche, antes de las tres, me fijé por fin en la portada del cuaderno azul. Cogí la lupa del mostrador y fui leyendo despacio, palabra por palabra, con un nudo en el estómago.",
+   "imagen": "magnifying glass over tiny printed paragraph on the cover of a blue notebook, no readable words, warm lamp, close-up, no people",
+   "ambiente": "interior",
+   "pausa": 1.2
+  },
+  {
+   "texto": "Ponía: «Quien firma este recibí se hace cargo de la botica, de sus existencias y de sus deudas. Atenderá la ventanilla hasta saldarlas todas. Mientras tanto, el boticario anterior queda libre».",
+   "imagen": "=",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "golpe_final",
+     "en": "queda libre"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "QUEDA LIBRE",
+     "en": "queda libre"
+    }
+   ],
+   "pausa": 2.6
+  },
+  {
+   "texto": "Pasé las hojas. Una firma por cada boticario. Don Ramiro, mil novecientos setenta y seis. Después, otros nombres, cada uno con menos años. La última, con tinta fresca, era la mía. La anterior, de hace doce años, era una letra que conocía de memoria: Alberto Ferrer. Mi padre.",
+   "imagen": "old notebook opened to a page of many handwritten signatures in different inks and different decades, the last one in fresh blue ink, close-up, no people",
+   "ambiente": "interior",
+   "sfx": [
+    {
+     "tipo": "golpe_final",
+     "en": "Mi padre"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "MI PADRE",
+     "en": "Mi padre"
+    }
+   ],
+   "pausa": 2.4
+  },
+  {
+   "texto": "Mi padre no hizo aquellas guardias por dinero. Había firmado, igual que yo. Se quedó todo el invierno atendiendo a la cola. Y en marzo se le paró el corazón. Don Ramiro lo sabía. Por eso me buscó a mí.",
+   "imagen": "=",
+   "ambiente": "interior",
+   "pausa": 2.2
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Ocho. Perdóname."
+  },
+  {
+   "texto": "Le escribí a don Ramiro con los dedos entumecidos. Le pregunté si lo sabía. Si sabía lo de mi padre cuando me contrató. Tardó en responder. Y cuando por fin escribió, lo leí y sentí algo peor que el frío.",
+   "imagen": "smartphone glowing on a marble pharmacy counter at night beside an old black ledger, dim green light, no people",
+   "ambiente": "interior",
+   "pausa": 3.8,
+   "chat": {
+    "contacto": "Don Ramiro",
+    "hora": "05:21",
+    "mensajes": [
+     {
+      "de": "yo",
+      "texto": "He leído el cuaderno. Y lo de mi padre.",
+      "en": "Le escribí a don Ramiro"
+     },
+     {
+      "de": "yo",
+      "texto": "¿Lo sabía cuando me contrató?",
+      "en": "Le pregunté si lo sabía"
+     },
+     {
+      "de": "el",
+      "texto": "Perdóname, Lucía.",
+      "en": "Tardó en responder"
+     },
+     {
+      "de": "el",
+      "texto": "Alguien tenía que firmar.",
+      "en": "cuando por fin escribió"
+     },
+     {
+      "de": "el",
+      "texto": "Tu padre también lo entendió. Al final.",
+      "en": "peor que el frío",
+      "borrado": true
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Corrí a la puerta. Estaba cerrada por fuera con llave desde la primera noche. Y la persiana metálica, bajada. Mi única salida era la ventanilla, y daba a la plaza, a la cola, a tres muertos que me esperaban.",
+   "imagen": "inside view of a locked glass pharmacy door at night with a metal roller shutter lowered outside, a key hole, cold green light, no people",
+   "ambiente": "estatica",
+   "personajes": [
+    {
+     "quien": "lucia",
+     "anim": "tiembla",
+     "x": 0.45,
+     "y": 0.97,
+     "alto": 0.72
+    }
+   ],
+   "sfx": [
+    {
+     "tipo": "golpes",
+     "en": "Corrí a la puerta"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "ENCERRADA",
+     "en": "cerrada por fuera"
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Nueve. El último de la cola."
+  },
+  {
+   "texto": "La sexta noche solo quedaban dos nombres. Atendí al penúltimo, un viejo cartero. Me rozó la mano al darme el cambio. Estaba tan fría que sentí cómo mi corazón se paraba un segundo.",
+   "imagen": "pharmacy night hatch pushed open from the inside, cold fog pouring in, dark village square beyond with a long queue of still shadows, green neon, no people",
+   "ambiente": "viento",
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "mi corazón se paraba"
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "texto": "Y el último nombre del libro estaba escrito con una letra que yo conocía. Ferrer, Alberto. Debe: una noche. A las tres, la campanilla sonó por última vez. Una sola vez. Muy bajito.",
+   "imagen": "old ledger with a single last line left unmarked at the bottom of a page, a red fountain pen beside it, close-up, no people",
+   "ambiente": "estatica",
+   "sfx": [
+    {
+     "tipo": "golpe_final",
+     "en": "Muy bajito"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "FERRER, ALBERTO",
+     "en": "Ferrer, Alberto"
+    }
+   ],
+   "pausa": 2.4
+  },
+  {
+   "texto": "Abrí la ventanilla. Y allí estaba. Con su abrigo marrón, el mismo que se llevó aquel invierno. El pelo blanco. La cara de siempre. «Hola, Lucía», dijo. «No me atiendas».",
+   "imagen": "view through an open pharmacy night hatch toward a dark snowy village square with a single streetlamp, green light on the windowsill, no people",
+   "ambiente": "viento",
+   "personajes": [
+    {
+     "quien": "alberto",
+     "anim": "aparece",
+     "x": 0.55,
+     "y": 0.97,
+     "alto": 0.64,
+     "en": "Y allí estaba"
+    }
+   ],
+   "sfx": [
+    {
+     "tipo": "latido",
+     "en": "Y allí estaba"
+    }
+   ],
+   "pausa": 2.0
+  },
+  {
+   "texto": "«Si me atiendes, descanso», me explicó. «Pero te llevo lo último que te queda de calor. Eso me pasó a mí con el último vecino. Se me paró el corazón antes de acabar. Por eso sigo en la cola, hija».",
+   "imagen": "=",
+   "ambiente": "viento",
+   "personajes": [
+    {
+     "quien": "alberto",
+     "anim": "respira",
+     "x": 0.55,
+     "y": 0.97,
+     "alto": 0.64
+    }
+   ],
+   "pausa": 1.4
+  },
+  {
+   "texto": "«Solo hay una forma de salir», siguió. «Que otra persona firme el recibí en tu lugar. Es lo que hizo Ramiro conmigo. No lo hagas, Lucía. Prométeme que no se lo harás a nadie».",
+   "imagen": "=",
+   "ambiente": "viento",
+   "personajes": [
+    {
+     "quien": "alberto",
+     "anim": "respira",
+     "x": 0.55,
+     "y": 0.97,
+     "alto": 0.64
+    }
+   ],
+   "pausa": 1.6
+  },
+  {
+   "texto": "Se lo prometí. Él sonrió, con esa sonrisa de siempre, y se alejó hacia la plaza, hacia su sitio en la cola. La cola, ya vacía, con mi padre solo bajo la farola, esperando a que alguien terminara el libro.",
+   "imagen": "thin layer of untouched snow in a village square at night under a single streetlamp, green neon glow reflected on it, no footprints at all, no people",
+   "ambiente": "nieve",
+   "pausa": 2.0
+  },
+  {
+   "texto": "A las ocho, don Ramiro levantó la persiana con un café en la mano. Miró mi pelo, blanco del todo. Miró el libro, con un único nombre sin tachar. «Una noche más, hija», murmuró. «Y esto se acaba para ti».",
+   "imagen": "village square at dawn in pale grey light, snow, a long line of footprints leading across it to the closed door of a pharmacy, metal roller shutter, no people",
+   "ambiente": "viento",
+   "pausa": 1.8
+  },
+  {
+   "texto": "Me quedaba una noche de contrato. Una. Si atendía a mi padre, me llevaría el último calor que me quedaba. Y si no lo atendía, el libro seguiría abierto, y la cola crecería con cada boticario que muriera. Sin final.",
+   "imagen": "=",
+   "ambiente": "viento",
+   "pausa": 2.0
+  },
+  {
+   "tipo": "capitulo",
+   "texto": "Diez. Quién firma."
+  },
+  {
+   "texto": "Esa tarde, con el cuaderno azul abierto en una página en blanco, escribí un mensaje a Inés. Lo releí tres veces. Pagaban el triple, ponía. Siete noches, tranquilas. Y le di a enviar.",
+   "imagen": "smartphone lying on a marble pharmacy counter next to an open blue notebook on a blank page and a pen, evening light, no people",
+   "ambiente": "interior",
+   "pausa": 4.0,
+   "chat": {
+    "contacto": "Inés",
+    "hora": "19:58",
+    "mensajes": [
+     {
+      "de": "yo",
+      "texto": "Tía, ¿sigues sin trabajo?",
+      "en": "escribí un mensaje a Inés"
+     },
+     {
+      "de": "el",
+      "texto": "Sí 😩 ¿Por qué?",
+      "en": "Lo releí tres veces"
+     },
+     {
+      "de": "yo",
+      "texto": "Hay unas guardias en una farmacia",
+      "en": "Pagaban el triple"
+     },
+     {
+      "de": "yo",
+      "texto": "Siete noches, el triple. Muy tranquilo",
+      "en": "Siete noches"
+     },
+     {
+      "de": "el",
+      "texto": "¡¡Dime dónde, ya!! 🙌",
+      "en": "le di a enviar"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Le prometí a mi padre que no se lo haría a nadie. Y lo he roto. Inés llega mañana en el primer tren. Yo estaré detrás del mostrador, con el pelo blanco y el bolígrafo preparado. Sé lo que le diré: que no se preocupe por la letra pequeña. Que firme y ya está.",
+   "imagen": "=",
+   "ambiente": "interior",
+   "impactos": [
+    {
+     "texto": "FIRMA Y YA ESTÁ",
+     "en": "firme y ya está"
+    }
+   ],
+   "pausa": 2.2
+  },
+  {
+   "texto": "Si algún día un amigo de confianza te escribe para ofrecerte unas guardias nocturnas, muy bien pagadas, en una farmacia de pueblo, antes de firmar nada, lee la letra pequeña. Yo no la leí. Y ahora soy yo quien escribe esos mensajes tan amables.",
+   "imagen": "small mountain village in central Spain at dusk in winter, stone houses, bare trees, thin snow on the rooftops, a single streetlamp, a green neon pharmacy cross glowing on a corner building, no people",
+   "ambiente": "viento",
+   "sfx": [
+    {
+     "tipo": "golpe_final",
+     "en": "tan amables"
+    }
+   ],
+   "impactos": [
+    {
+     "texto": "LA LETRA PEQUEÑA",
+     "en": "la letra pequeña"
+    }
+   ],
+   "pausa": 2.6
+  }
+ ]
+}
